@@ -1,0 +1,60 @@
+# Private configuration and credentials
+.env
+.env.*
+*.pem
+*.key
+*.p12
+*.pfx
+*.keystore
+*.jks
+# Dependencies and generated assets
+/vendor/
+/node_modules/
+/public/build/
+/public/hot
+/public/storage
+/dist/
+/build/
+/coverage/
+/.phpunit.cache/
+.phpunit.result.cache
+/.next/
+/.turbo/
+/.vercel/
+/.venv/
+/venv/
+__pycache__/
+*.py[cod]
+# Runtime files; only empty directory placeholders are source controlled
+/bootstrap/cache/*
+!/bootstrap/cache/.gitignore
+/storage/**
+!/storage/**/
+!/storage/**/.gitignore
+/.data/
+*.sqlite
+*.sqlite3
+*.sqlite-wal
+*.sqlite-shm
+*.sqlite3-wal
+*.sqlite3-shm
+*.db
+*.sql
+*.log
+*.cache
+*.zip
+*.tar
+*.tar.gz
+*.tgz
+*.7z
+# Editor and operating-system files
+.DS_Store
+.idea/
+.vscode/
+# Instruction, skill and generated workflow metadata
+AGENTS.md
+SKILL.md
+skills/
+.github/workflows/
+.cursor/
+.locadex/

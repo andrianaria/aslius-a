@@ -1,0 +1,219 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+[x-cloak] {
+    display: none;
+}
+
+@layer components {
+    .loader {
+        border-top-color: #3498db;
+        animation: spin 1s linear infinite;
+    }
+
+    @keyframes spin {
+        0% {
+            transform: rotate(0deg);
+        }
+        100% {
+            transform: rotate(360deg);
+        }
+    }
+    input,
+    textarea,
+    select,
+    button {
+        @apply text-xs !important;
+    }
+    body {
+        @apply text-xs !important;
+    }
+    .align-top {
+        vertical-align: top;
+    }
+    .wrap-text {
+        white-space: normal;
+        overflow-wrap: break-word;
+    }
+    .fixed-width-300 {
+        width: 300px;
+    }
+    .fixed-width-80 {
+        width: 80px;
+    }
+    .font-extrabold {
+        font-weight: 800;
+    }
+    .text-xxl {
+        font-size: 1.5rem; /* 24px */
+        line-height: 2rem; /* 32px */
+    }
+    .text-xxs {
+        font-size: 0.6rem !important; /* 24px */
+    }
+    .text-danger {
+        @apply text-red-600 text-xs;
+    }
+    .text-warning {
+        @apply text-yellow-600 text-xs;
+    }
+    .bg-primary {
+        background-color: rgb(30 64 175);
+    }
+    .btn-primary {
+        @apply inline-block rounded bg-blue-800 px-6 pb-2 pt-2.5 text-xs font-medium uppercase leading-normal
+       text-white shadow-[0_4px_9px_-4px_#3b71ca] transition duration-150 ease-in-out hover:bg-blue-600
+       hover:shadow-[0_8px_9px_-4px_rgba(59,113,202,0.3),0_4px_18px_0_rgba(59,113,202,0.2)] focus:bg-blue-600
+       focus:shadow-[0_8px_9px_-4px_rgba(59,113,202,0.3),0_4px_18px_0_rgba(59,113,202,0.2)] focus:outline-none focus:ring-0
+        active:bg-blue-700 active:shadow-[0_8px_9px_-4px_rgba(59,113,202,0.3),0_4px_18px_0_rgba(59,113,202,0.2)]
+        dark:shadow-[0_4px_9px_-4px_rgba(59,113,202,0.5)]
+        dark:hover:shadow-[0_8px_9px_-4px_rgba(59,113,202,0.2),0_4px_18px_0_rgba(59,113,202,0.1)]
+        dark:focus:shadow-[0_8px_9px_-4px_rgba(59,113,202,0.2),0_4px_18px_0_rgba(59,113,202,0.1)]
+        dark:active:shadow-[0_8px_9px_-4px_rgba(59,113,202,0.2),0_4px_18px_0_rgba(59,113,202,0.1)];
+    }
+    .btn-secondary {
+        @apply inline-block rounded bg-blue-100 px-6 pb-2 pt-2.5 text-xs font-medium uppercase leading-normal
+        text-blue-700 transition duration-150 ease-in-out hover:bg-blue-100 focus:bg-blue-100
+        focus:outline-none focus:ring-0 active:bg-blue-200;
+    }
+    .btn-danger {
+        @apply inline-block rounded bg-red-600 px-6 pb-2 pt-2.5 text-xs font-medium uppercase leading-normal
+        text-red-100 transition duration-150 ease-in-out hover:bg-red-400 focus:bg-red-400
+        focus:outline-none focus:ring-0 active:bg-red-700;
+    }
+    .btn-warning {
+        @apply inline-block rounded bg-yellow-600 px-6 pb-2 pt-2.5 text-xs font-medium uppercase leading-normal
+        text-yellow-100 transition duration-150 ease-in-out hover:bg-yellow-400 focus:bg-yellow-400
+        focus:outline-none focus:ring-0 active:bg-yellow-700;
+    }
+    #modal-container {
+        margin-bottom: auto;
+    }
+    .alert {
+        @apply rounded-md;
+    }
+
+    .alert-danger {
+        @apply bg-red-300 text-xs text-gray-900;
+    }
+
+    /* CHECKBOX TOGGLE SWITCH */
+    /* @apply rules for documentation, these do not work as inline style */
+    .toggle-checkbox:checked {
+        @apply right-0 border-green-400;
+    }
+    .toggle-checkbox:checked + .toggle-label {
+        @apply bg-green-400;
+    }
+    /* Table Styles */
+    .table {
+        @apply divide-y divide-gray-200 mb-4;
+    }
+
+    .table th {
+        @apply p-2 py-3 bg-gray-50 text-center text-xxs leading-4 font-medium text-gray-500 uppercase tracking-wider;
+    }
+    .table td {
+        @apply p-2 py-4 border text-xxs;
+    }
+
+    .table tbody {
+        @apply bg-white divide-y divide-gray-200 text-xxs;
+    }
+
+    .table tbody tr:nth-child(even) {
+        @apply bg-gray-50;
+    }
+
+    a {
+        @apply cursor-pointer;
+    }
+
+    h2 {
+        @apply text-xl font-bold;
+    }
+    .modal-custom-width {
+        max-width: 800px;
+    }
+    .table-responsive {
+        overflow-x: auto;
+        -webkit-overflow-scrolling: touch;
+    }
+    .status-column {
+        min-width: 100px;
+        text-align: center;
+        white-space: nowrap;
+        overflow: hidden;
+        text-overflow: ellipsis;
+    }
+    .bg-yellow-200 {
+        --tw-bg-opacity: 1;
+        background-color: rgb(254 240 138 / var(--tw-bg-opacity));
+    }
+    .bg-yellow-500 {
+        --tw-bg-opacity: 1;
+        background-color: rgb(234 179 8 / var(--tw-bg-opacity));
+    }
+    .bg-yellow-600 {
+        --tw-bg-opacity: 1;
+        background-color: rgb(202 138 4 / var(--tw-bg-opacity));
+    }
+    .bg-sky-600 {
+        background-color: rgb(2 132 199);
+    }
+    .nav-slot {
+        @apply pt-6 text-xs font-medium leading-5 text-gray-500 duration-150 ease-in-out hover:text-gray-700 focus:outline-none transition;
+    }
+    .nav-responsive-slot {
+        @apply pl-4 pr-4 py-2 pt-6 text-left text-xs font-medium text-gray-500 duration-150 ease-in-out hover:text-gray-700 focus:outline-none transition;
+    }
+    div.scrollmenu {
+        overflow: auto;
+        white-space: nowrap;
+    }
+    .sticky-col {
+        position: sticky;
+        background-color: #fff;
+    }
+    .sticky-left {
+        left: 0;
+        z-index: 1;
+        box-shadow: 2px 0 5px rgba(0, 0, 0, 0.1);
+    }
+    @media (max-width: 768px) {
+        .hide-on-mobile {
+            display: none;
+        }
+    }
+    .select2-dropdown-fixed {
+        position: fixed !important;
+    }
+    /* Pastikan dropdown di atas modal */
+    .select2-container--open {
+        z-index: 99999 !important;
+    }
+
+    /* Ini bantu kalau dropdownParent = modal dan modal punya positioning aneh */
+    .select2-container {
+        width: 100% !important;
+    }
+}
+
+/* Original system-font symbols; no icon fonts are distributed. */
+.fa, .fas, .far { font-family: system-ui, sans-serif; font-style: normal; }
+.fa-ban::before { content: "⊘"; }
+.fa-bolt::before { content: "↯"; }
+.fa-chevron-down::before { content: "⌄"; }
+.fa-chevron-right::before { content: "›"; }
+.fa-edit::before { content: "✎"; }
+.fa-envelope::before { content: "✉"; }
+.fa-eye::before { content: "◉"; }
+.fa-info-circle::before { content: "ⓘ"; }
+.fa-minus-circle::before { content: "⊖"; }
+.fa-money-bill::before { content: "$"; }
+.fa-phone::before { content: "☎"; }
+.fa-plus-circle::before { content: "⊕"; }
+.fa-print::before { content: "▤"; }
+.fa-times::before { content: "×"; }
+.fa-trash::before, .fa-trash-alt::before { content: "⌫"; }
