@@ -19,7 +19,7 @@ SweetAlert2, Bootstrap, and Vite are not relicensed by the root application lice
 Preserve the installed packages' copyright and license notices when redistributing
 a dependency installation or compiled assets.
 
-The included Roll&Rock wordmark, default product illustration, system-font icon
-symbols, and procedural feedback tones were created for this source copy and are
-covered by the root license. Earlier logo images, product photos, audio files,
+New Roll&Rock PNG wordmark branding is included alongside the local default
+product illustration, system-font icon symbols, and procedural feedback tones.
+These additions are covered by the root license. Earlier logo images, product photos, audio files,
 favicons, remote fonts, and compiled/vendor assets are not included.

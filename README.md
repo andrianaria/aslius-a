@@ -86,7 +86,8 @@ compiled builds, and workflow/instruction metadata are omitted. Only empty writa
 directory placeholders remain under `storage` and `bootstrap/cache`.
 
 Application branding is Roll&Rock, including generated order/barcode prefixes and
-text invoice headers. New SVG source illustrations replace the earlier images;
+invoice headers. New Roll&Rock PNG branding is included for application, label
+and packing-list wordmarks. A local SVG illustration replaces earlier product images;
 procedural feedback tones replace recordings. Fonts use the operating system.
 Frontend libraries are declared package dependencies rather than CDN scripts.
 No production or external service is required by the sample local configuration.

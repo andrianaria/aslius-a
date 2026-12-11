@@ -11,6 +11,7 @@ use Maatwebsite\Excel\Concerns\ShouldAutoSize;
 use Maatwebsite\Excel\Concerns\WithEvents;
 use Maatwebsite\Excel\Events\AfterSheet;
 use PhpOffice\PhpSpreadsheet\Worksheet\Worksheet;
+use PhpOffice\PhpSpreadsheet\Worksheet\Drawing;
 
 class PackingListExport implements FromCollection, WithStyles, ShouldAutoSize, WithEvents
 {
@@ -190,8 +191,18 @@ class PackingListExport implements FromCollection, WithStyles, ShouldAutoSize, W
     {
         return [
             AfterSheet::class => function (AfterSheet $event) {
-                // A text wordmark avoids distributing an unverified image asset.
                 $event->sheet->getDelegate()->setCellValue('A1', 'Roll&Rock');
+                $logoPath = public_path('assets/rollrock-logo.png');
+                if (is_file($logoPath)) {
+                    $logo = new Drawing();
+                    $logo->setName('Roll&Rock');
+                    $logo->setDescription('Roll&Rock wordmark');
+                    $logo->setPath($logoPath);
+                    $logo->setWidth(240);
+                    $logo->setCoordinates('A1');
+                    $logo->setWorksheet($event->sheet->getDelegate());
+                    $event->sheet->getDelegate()->setCellValue('A1', '');
+                }
                 // Set row height for the first row to match the logo height
                 $event->sheet->getDelegate()->getRowDimension(1)->setRowHeight(90);
 
